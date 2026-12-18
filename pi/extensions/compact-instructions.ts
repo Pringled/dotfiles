@@ -11,7 +11,9 @@ Each decision, the reason for it, and the alternatives that were rejected.
 The user's instructions, preferences and corrections, close to their own words.
 ## Current State
 What was being done at the end, what is verified, and the exact next step.
-Keep exact names, paths, numbers, commands and error messages.`;
+Keep exact names, paths, numbers, commands and error messages.
+Keep the whole summary under about 1,500 words: list finished work as one short line per item, and drop details of finished
+work that the next steps don't need.`;
 
 export default function (pi: ExtensionAPI) {
 	pi.on("session_before_compact", async (event, ctx) => {
